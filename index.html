@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مجمع سوار العناية الطبي بتبوك | عيادتك الرقمية</title>
+    <!-- Tailwind CSS for modern responsive styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: IBM Plex Sans Arabic & Amiri -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        ibm: ['IBM Plex Sans Arabic', 'sans-serif'],
+                        amiri: ['Amiri', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            pink: '#D96C9D',      /* Primary Pink */
+                            purple: '#8B5FBF',    /* Secondary Purple */
+                            white: '#FFFFFF',
+                            light: '#FDF8FC',     /* Light BG */
+                            dark: '#2d1847',      /* Elegant Deep Purple for Dark elements */
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Amiri', serif;
+            scroll-behavior: smooth;
+        }
+        .font-header-btn {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-brand-light text-slate-800">
+
+    <!-- Top Alert bar: Simulating live special offers -->
+    <div class="bg-brand-dark text-white text-center py-2 px-4 text-xs sm:text-sm font-semibold flex justify-center items-center gap-2 font-header-btn">
+        <span class="bg-brand-pink text-white text-[10px] px-2 py-0.5 rounded-full animate-pulse">عرض محدود</span>
+        <span>حملة عروض التجميل والأسنان لعام 2026 بخصومات تصل إلى 65% في فرع تبوك!</span>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="bg-white/95 backdrop-blur-md sticky top-0 z-40 shadow-sm border-b border-pink-100/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+            
+            <!-- Logo area using precise SVG tracing of their brand mark (Butterfly + Tooth) -->
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 flex items-center justify-center transform hover:scale-105 transition-transform">
+                    <svg viewBox="0 0 100 110" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Smiling Tooth Base (Green-ish Tone to match uploaded logo) -->
+                        <path d="M 50,60 C 35,60 28,65 28,80 C 28,95 35,105 40,105 C 44,105 46,101 50,101 C 54,101 56,105 60,105 C 65,105 72,95 72,80 C 72,65 65,60 50,60 Z" fill="none" stroke="#8cb88f" stroke-width="4.5" stroke-linecap="round" />
+                        <!-- Smile Line -->
+                        <path d="M 42,85 Q 50,91 58,85" fill="none" stroke="#8cb88f" stroke-width="3" stroke-linecap="round" />
+                        
+                        <!-- Elegant Butterfly Upper Part (Purple/Pink tones) -->
+                        <!-- Left Wing -->
+                        <path d="M 50,56 C 45,45 20,40 28,25 C 33,15 48,22 50,42" fill="#D96C9D" opacity="0.85" />
+                        <path d="M 50,56 C 48,50 35,52 32,46 C 29,40 42,35 50,45" fill="#8B5FBF" opacity="0.9" />
+                        <!-- Right Wing -->
+                        <path d="M 50,56 C 55,45 80,40 72,25 C 67,15 52,22 50,42" fill="#D96C9D" opacity="0.85" />
+                        <path d="M 50,56 C 52,50 65,52 68,46 C 71,40 58,35 50,45" fill="#8B5FBF" opacity="0.9" />
+                        
+                        <!-- Antennae -->
+                        <path d="M 48,25 Q 40,18 36,19" fill="none" stroke="#8B5FBF" stroke-width="2.5" stroke-linecap="round" />
+                        <path d="M 52,25 Q 60,18 64,19" fill="none" stroke="#8B5FBF" stroke-width="2.5" stroke-linecap="round" />
+                        <circle cx="36" cy="19" r="2" fill="#8B5FBF" />
+                        <circle cx="64" cy="19" r="2" fill="#8B5FBF" />
+                    </svg>
+                </div>
+                <div class="font-header-btn">
+                    <span class="text-lg font-extrabold text-brand-dark block leading-tight tracking-wide">سوار العناية</span>
+                    <span class="text-[10px] text-brand-pink font-semibold block">المجمع الطبي المتخصص بتبوك</span>
+                </div>
+            </div>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden lg:flex items-center gap-6 font-semibold text-slate-600 font-header-btn text-sm">
+                <a href="#about" class="hover:text-brand-pink transition-colors">عن المجمع</a>
+                <a href="#services" class="hover:text-brand-pink transition-colors">تخصصاتنا</a>
+                <a href="#offers" class="hover:text-brand-pink transition-colors">العروض الحصرية</a>
+                <a href="#doctors" class="hover:text-brand-pink transition-colors">أطباؤنا</a>
+                <a href="#booking-section" class="hover:text-brand-pink transition-colors">احجز موعداً</a>
+            </nav>
+
+            <!-- Social Links & Call Actions (Desktop) -->
+            <div class="hidden md:flex items-center gap-4 font-header-btn">
+                <div class="flex items-center gap-2 text-slate-400 border-l border-slate-200 pl-4">
+                    <a href="https://instagram.com" target="_blank" class="hover:text-brand-pink transition-colors text-lg"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://tiktok.com" target="_blank" class="hover:text-brand-dark transition-colors text-lg"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://twitter.com" target="_blank" class="hover:text-brand-pink transition-colors text-lg"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+                <a href="#booking-section" class="bg-gradient-to-r from-brand-pink to-brand-purple hover:opacity-90 text-white font-bold px-5 py-2.5 rounded-xl shadow-lg shadow-pink-100 transition-all transform hover:-translate-y-0.5 text-xs sm:text-sm">
+                    <i class="fa-solid fa-calendar-check ml-1.5"></i> احجز موعدك الآن
+                </a>
+            </div>
+
+            <!-- Hamburger Button (Mobile Only) -->
+            <button id="mobile-menu-btn" class="lg:hidden text-brand-dark focus:outline-none p-2" aria-label="Open Mobile Menu">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="fixed inset-0 bg-brand-dark/95 backdrop-blur-md z-50 transform translate-x-full transition-transform duration-300 lg:hidden flex flex-col justify-between p-8 text-white font-header-btn">
+        <div class="space-y-6">
+            <div class="flex justify-between items-center pb-6 border-b border-white/10">
+                <span class="text-xl font-extrabold text-brand-pink">سوار العناية</span>
+                <button id="mobile-menu-close-btn" class="text-white text-2xl focus:outline-none"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <nav class="flex flex-col gap-5 text-lg font-semibold">
+                <a href="#about" class="mobile-link hover:text-brand-pink transition-colors"><i class="fa-solid fa-circle-info ml-2 text-brand-pink"></i>عن المجمع</a>
+                <a href="#services" class="mobile-link hover:text-brand-pink transition-colors"><i class="fa-solid fa-stethoscope ml-2 text-brand-pink"></i>تخصصاتنا</a>
+                <a href="#offers" class="mobile-link hover:text-brand-pink transition-colors"><i class="fa-solid fa-tags ml-2 text-brand-pink"></i>العروض الحصرية</a>
+                <a href="#doctors" class="mobile-link hover:text-brand-pink transition-colors"><i class="fa-solid fa-user-doctor ml-2 text-brand-pink"></i>أطباؤنا</a>
+                <a href="#booking-section" class="mobile-link hover:text-brand-pink transition-colors"><i class="fa-solid fa-calendar-check ml-2 text-brand-pink"></i>احجز موعداً</a>
+            </nav>
+        </div>
+        
+        <div class="space-y-6 border-t border-white/10 pt-6">
+            <div class="flex justify-center gap-6 text-2xl">
+                <a href="https://instagram.com" target="_blank" class="hover:text-brand-pink transition-colors text-white"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://tiktok.com" target="_blank" class="hover:text-brand-pink transition-colors text-white"><i class="fa-brands fa-tiktok"></i></a>
+                <a href="https://twitter.com" target="_blank" class="hover:text-brand-pink transition-colors text-white"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://wa.me/966500000000" target="_blank" class="hover:text-brand-pink transition-colors text-white"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+            <p class="text-center text-xs text-slate-400 font-medium">مجمع سوار العناية بتبوك - هاتف: 920002143</p>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-b from-brand-light via-white to-brand-light py-12 lg:py-20 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            
+            <!-- Hero text container -->
+            <div class="space-y-6 text-right z-10">
+                <div class="inline-flex items-center gap-2 bg-pink-100/60 text-brand-pink px-4 py-1.5 rounded-full text-xs font-bold font-header-btn">
+                    <i class="fa-solid fa-location-dot"></i> متاح الآن في منطقة تبوك
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-brand-dark leading-[1.25] font-header-btn">
+                    منظومة رعاية وجمال <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-pink to-brand-purple">رعايتكم هيبتنا.. </span>
+                </h1>
+                <p class="text-lg sm:text-xl text-slate-600 leading-relaxed max-w-xl">
+                    في مجمع سوار العناية، نصنع من الرعاية الصحية تجربة استثنائية. نجمع لك نخبة من أفضل الأطباء والاستشاريين بتبوك، لتقديم أرقى خدمات علاج الأسنان والتجميل والجلدية بأحدث التقنيات العالمية وبأعلى كفاءة.
+                </p>
+                
+                <!-- Trust Indicators -->
+                <div class="grid grid-cols-3 gap-4 py-4 border-y border-pink-100/80 max-w-lg font-header-btn">
+                    <div>
+                        <span class="block text-2xl sm:text-3xl font-extrabold text-brand-pink">100%</span>
+                        <span class="text-xs text-slate-500 font-semibold">أطباء مرخصين</span>
+                    </div>
+                    <div>
+                        <span class="block text-2xl sm:text-3xl font-extrabold text-brand-purple">15+</span>
+                        <span class="text-xs text-slate-500 font-semibold">سنة خبرة ممتدة</span>
+                    </div>
+                    <div>
+                        <span class="block text-2xl sm:text-3xl font-extrabold text-brand-pink">24/7</span>
+                        <span class="text-xs text-slate-500 font-semibold">حجز ودعم رقمي</span>
+                    </div>
+                </div>
+
+                <!-- Live Actions -->
+                <div class="flex flex-col sm:flex-row items-center gap-4 pt-2 font-header-btn">
+                    <a href="#booking-section" class="w-full sm:w-auto text-center bg-gradient-to-r from-brand-pink to-brand-purple hover:opacity-95 text-white font-bold text-lg px-8 py-4 rounded-2xl shadow-xl shadow-pink-100 transition-all transform hover:-translate-y-1">
+                        ابدأ حجز موعد سريع
+                    </a>
+                    <a href="https://wa.me/966500000000?text=استفسار عن عروض سوار العناية" target="_blank" class="w-full sm:w-auto text-center bg-white hover:bg-slate-50 border-2 border-slate-200 text-slate-700 font-bold text-lg px-8 py-4 rounded-2xl transition-all flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-emerald-500 text-2xl"></i> تواصل واتساب
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero Image with luxury background frames -->
+            <div class="relative flex justify-center lg:justify-end">
+                <div class="absolute -top-12 -right-12 w-72 h-72 bg-brand-pink/10 rounded-full mix-blend-multiply filter blur-2xl opacity-40 animate-blob"></div>
+                <div class="absolute -bottom-8 -left-12 w-72 h-72 bg-brand-purple/10 rounded-full mix-blend-multiply filter blur-2xl opacity-40 animate-blob animation-delay-2000"></div>
+                
+                <div class="relative w-full max-w-md h-[450px] rounded-3xl overflow-hidden shadow-2xl border-4 border-white transform hover:rotate-1 transition-transform duration-300">
+                    <!-- Elegant Abstract Vector/Image Container representing a dentist -->
+                    <div class="absolute inset-0 bg-gradient-to-tr from-brand-purple/20 to-brand-pink/30 flex items-center justify-center">
+                        <svg class="w-2/3 h-2/3 text-brand-purple/20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10h-4v4h-2v-4H7v-2h4V7h2v4h4v2z"/>
+                        </svg>
+                    </div>
+                    <!-- Overlaid real fallback doctor visual representation -->
+                    <img src="unnamed.webp" alt="Swar Al Inaya Clinic Dentist" class="w-full h-full object-cover relative z-10" onerror="this.style.display='none'">
+                    
+                    <!-- Floating Widget -->
+                    <div class="absolute bottom-6 right-6 z-20 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-xl border border-pink-50 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-brand-pink text-white flex items-center justify-center"><i class="fa-solid fa-heart-pulse"></i></div>
+                        <div class="font-header-btn">
+                            <span class="block text-[10px] text-slate-400">معدل رضا المرضى</span>
+                            <span class="block text-xs font-bold text-brand-dark">99.4% ممتاز</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Booking Interactive Engine -->
+    <section id="booking-section" class="relative -mt-10 z-20 max-w-5xl mx-auto px-4">
+        <div class="bg-white rounded-3xl shadow-2xl shadow-pink-100/50 border border-pink-50 p-6 md:p-8">
+            <div class="text-center md:text-right mb-6 font-header-btn">
+                <span class="text-xs font-bold text-brand-pink block mb-1">تفاعل سريع كأنك مريض حقيقي</span>
+                <h3 class="text-2xl font-extrabold text-brand-dark">بوابة الحجز الإلكتروني والذكية</h3>
+                <p class="text-slate-500 text-sm">حدد خياراتك لرؤية كيفية توثيق المواعيد تلقائياً</p>
+            </div>
+            
+            <form id="booking-form" onsubmit="handleDemoBooking(event)" class="grid grid-cols-1 md:grid-cols-4 gap-4 items-end font-header-btn">
+                <!-- Select Specialty -->
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-2">العيادة / القسم</label>
+                    <div class="relative">
+                        <select id="spec-select" required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm text-slate-700 font-semibold focus:outline-none focus:ring-2 focus:ring-brand-pink appearance-none">
+                            <option value="" disabled selected>اختر العيادة...</option>
+                            <option value="الجلدية والليزر والتجميل">عيادة الجلدية والليزر والتجميل</option>
+                            <option value="طب وجراحة الأسنان">عيادة طب وجراحة الأسنان</option>
+                            <option value="الأطفال والعامة">عيادة الأطفال والعامة</option>
+                            <option value="مختبر التحاليل الفورية">مختبر التحاليل الفورية</option>
+                        </select>
+                        <i class="fa-solid fa-chevron-down absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none"></i>
+                    </div>
+                </div>
+
+                <!-- Select Doctor -->
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-2">الطبيب المفضل</label>
+                    <div class="relative">
+                        <select id="doc-select" required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm text-slate-700 font-semibold focus:outline-none focus:ring-2 focus:ring-brand-pink appearance-none">
+                            <option value="" disabled selected>اختر الدكتور...</option>
+                            <option value="د. ريما العسيري - أخصائية الجلدية والتجميل">د. ريما العسيري (جلدية وتجميل)</option>
+                            <option value="د. فهد البلوي - استشاري طب الأسنان">د. فهد البلوي (استشاري أسنان)</option>
+                            <option value="د. سارة الشهري - طبيبة الأطفال">د. سارة الشهري (أخصائية أطفال)</option>
+                            <option value="أي طبيب متاح">أي طبيب متاح فوراً</option>
+                        </select>
+                        <i class="fa-solid fa-chevron-down absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none"></i>
+                    </div>
+                </div>
+
+                <!-- Booking Date -->
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-2">تاريخ الحجز</label>
+                    <input type="date" id="date-select" required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm text-slate-700 font-semibold focus:outline-none focus:ring-2 focus:ring-brand-pink">
+                </div>
+
+                <!-- Action Submit -->
+                <button type="submit" class="w-full bg-gradient-to-r from-brand-pink to-brand-purple hover:opacity-95 text-white font-bold py-3.5 px-6 rounded-xl transition-all shadow-md shadow-pink-100 flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-calendar-plus"></i>
+                    <span>حجز موعد فوري</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Custom Booking Success Modal -->
+    <div id="success-modal" class="fixed inset-0 bg-brand-dark/60 backdrop-blur-sm flex items-center justify-center z-50 hidden">
+        <div class="bg-white rounded-3xl p-8 max-w-md w-full mx-4 text-center space-y-6 shadow-2xl border border-pink-50">
+            <div class="w-20 h-20 bg-pink-100 text-brand-pink rounded-full flex items-center justify-center mx-auto text-4xl shadow-inner">
+                <i class="fa-solid fa-heart-circle-check"></i>
+            </div>
+            <div class="space-y-2 font-header-btn">
+                <h4 class="text-2xl font-extrabold text-brand-dark">تم حجز موعدك الافتراضي!</h4>
+                <p class="text-slate-500 text-sm leading-relaxed">لقد قمت بمحاكاة حجز موعد حقيقي بنجاح. في النظام الفعلي، يتلقى المريض تذكرة حجز فوري عبر الواتساب لتأكيد الموعد وضمان الحضور.</p>
+            </div>
+            
+            <div class="bg-brand-light p-4 rounded-xl border border-pink-100/50 text-right text-xs space-y-1 text-slate-600 font-header-btn">
+                <p><strong>العيادة:</strong> <span id="modal-spec" class="text-brand-purple">---</span></p>
+                <p><strong>الطبيب:</strong> <span id="modal-doc" class="text-brand-purple">---</span></p>
+                <p><strong>التاريخ:</strong> <span id="modal-date" class="text-brand-purple">---</span></p>
+            </div>
+
+            <button onclick="closeSuccessModal()" class="w-full bg-gradient-to-r from-brand-pink to-brand-purple text-white font-bold py-3 rounded-xl transition-all font-header-btn">
+                إغلاق التجربة
+            </button>
+        </div>
+    </div>
+
+    <!-- About the Complex (عن المجمع) -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- SVG Illustration of Modern Hospital / Clinic Lobby -->
+                <div class="relative rounded-3xl overflow-hidden shadow-xl max-h-[500px]">
+                    <img src="unnamed.webp" alt="Swar Al Inaya Medical Complex Lobby Interior" class="w-full h-full object-cover">
+                    <!-- Backdrop Gradient -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/40 to-transparent"></div>
+                </div>
+                
+                <div class="space-y-6 text-right">
+                    <span class="text-xs font-bold text-brand-pink uppercase tracking-widest font-header-btn bg-pink-50 px-3.5 py-1 rounded-full"><i class="fa-solid fa-house-chimney-medical ml-1.5"></i>تاريخنا ورسالتنا</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark font-header-btn leading-snug">رعاية صحية وتجميلية ترتقي لحجم تطلعاتكم</h2>
+                    <p class="text-lg text-slate-600 leading-relaxed">
+                        يعد مجمع سوار العناية الطبي أحد الصروح الطبية الرائدة في منطقة تبوك، حيث تأسسنا برؤية راسخة تهدف لتوفير أجود أنواع الرعاية الطبية وفقاً للمقاييس العالمية. نهدف دائماً إلى تسهيل تجربة المريض وضمان سلامته وراحته النفسية.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed">
+                        نضم تحت سقفنا أحدث الأجهزة والتقنيات الطبية المعتمدة لتقديم خدمات تشخيصية وعلاجية وتجميلية متكاملة لجميع أفراد الأسرة بتبوك، مدعومة بكادر متميز يسعى دائماً لراحتكم وابتسامتكم الساحرة.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 font-header-btn">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-pink-100 text-brand-pink flex items-center justify-center shrink-0 mt-1"><i class="fa-solid fa-shield-halved"></i></div>
+                            <div>
+                                <h4 class="font-bold text-brand-dark text-sm">أعلى معايير التعقيم</h4>
+                                <p class="text-slate-500 text-xs mt-0.5">بروتوكولات مكافحة العدوى والتعقيم اليومي الصارم.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-purple-100 text-brand-purple flex items-center justify-center shrink-0 mt-1"><i class="fa-solid fa-award"></i></div>
+                            <div>
+                                <h4 class="font-bold text-brand-dark text-sm">كوادر استشارية وطنية</h4>
+                                <p class="text-slate-500 text-xs mt-0.5">أفضل الكفاءات والأخصائيين ذوي الخبرة والشهادات المرموقة.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Clinical Services -->
+    <section id="services" class="py-20 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3 font-header-btn">
+                <span class="text-brand-pink font-extrabold text-xs uppercase tracking-wider bg-pink-100/60 px-3 py-1 rounded-full">بنية تحتية متطورة بتبوك</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark">أقسام وعيادات مجمع سوار العناية</h2>
+                <p class="text-slate-500 text-sm">حلول تشخيصية، علاجية، وتجميلية شاملة تحت سقف واحد</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-3xl border border-pink-100/50 shadow-sm hover:shadow-md transition-shadow group text-right">
+                    <div class="w-14 h-14 bg-pink-50 text-brand-pink rounded-2xl flex items-center justify-center text-2xl group-hover:bg-brand-pink group-hover:text-white transition-colors mb-6">
+                        <i class="fa-solid fa-tooth"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3 font-header-btn">طب الأسنان وتجميلها</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-4">تركيبات الزيركون واللومينير والعدسات التجميلية، زراعة وتقويم الأسنان بأحدث التقنيات وبأيدي استشاريين متخصصين.</p>
+                    <a href="#booking-section" class="text-brand-pink group-hover:text-brand-purple font-bold text-xs inline-flex items-center gap-1.5 hover:underline font-header-btn">أحجز الآن <i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-3xl border border-pink-100/50 shadow-sm hover:shadow-md transition-shadow group text-right">
+                    <div class="w-14 h-14 bg-purple-50 text-brand-purple rounded-2xl flex items-center justify-center text-2xl group-hover:bg-brand-purple group-hover:text-white transition-colors mb-6">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3 font-header-btn">الجلدية والليزر والتجميل</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-4">جلسات الحقن المتقدم كالفيلر والبوتوكس، إبر النضارة والشد، وتفتيت التصبغات واستعادة وهج وجمال بشرتك الطبيعي.</p>
+                    <a href="#booking-section" class="text-brand-purple group-hover:text-brand-pink font-bold text-xs inline-flex items-center gap-1.5 hover:underline font-header-btn">أحجز الآن <i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-3xl border border-pink-100/50 shadow-sm hover:shadow-md transition-shadow group text-right">
+                    <div class="w-14 h-14 bg-pink-50 text-brand-pink rounded-2xl flex items-center justify-center text-2xl group-hover:bg-brand-pink group-hover:text-white transition-colors mb-6">
+                        <i class="fa-solid fa-child"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3 font-header-btn">الأطفال والطب العام</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-4">كادر طبي خبير ومحبب للأطفال لمتابعة النمو والصحة العامة واللقاحات الأساسية لضمان سلامة أولادكم وراحتهم.</p>
+                    <a href="#booking-section" class="text-brand-pink group-hover:text-brand-purple font-bold text-xs inline-flex items-center gap-1.5 hover:underline font-header-btn">أحجز الآن <i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-white p-8 rounded-3xl border border-pink-100/50 shadow-sm hover:shadow-md transition-shadow group text-right">
+                    <div class="w-14 h-14 bg-purple-50 text-brand-purple rounded-2xl flex items-center justify-center text-2xl group-hover:bg-brand-purple group-hover:text-white transition-colors mb-6">
+                        <i class="fa-solid fa-flask-vial"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-dark mb-3 font-header-btn">المختبر والتحاليل الفورية</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-4">الفحوصات الشاملة الدقيقة والسريعة بنتائج معتمدة وموثوقة ترسل فورياً إلى هاتفك لسهولة المتابعة مع أطبائك.</p>
+                    <a href="#booking-section" class="text-brand-purple group-hover:text-brand-pink font-bold text-xs inline-flex items-center gap-1.5 hover:underline font-header-btn">أحجز الآن <i class="fa-solid fa-arrow-left"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section (عروض حملة سوار تبوك) -->
+    <section id="offers" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3 font-header-btn">
+                <span class="text-brand-pink font-extrabold text-xs uppercase tracking-wider bg-pink-100/60 px-3.5 py-1 rounded-full">الأكثر طلباً ورواجاً</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark">عروض موسم "سوار تبوك" لعام 2026</h2>
+                <p class="text-slate-500 text-sm">عروض تجميلية بأسعار منافسة تمكّنك من حجز الخدمة بنقرة واحدة</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Offer Card 1 -->
+                <div class="bg-brand-light rounded-3xl overflow-hidden border border-pink-100/60 hover:shadow-xl transition-shadow flex flex-col justify-between group">
+                    <div class="p-6 space-y-4">
+                        <div class="flex justify-between items-center font-header-btn">
+                            <span class="bg-rose-100 text-rose-700 text-xs px-3 py-1 rounded-full font-bold">إزالة الشعر بالليزر</span>
+                            <span class="text-brand-purple font-bold text-sm"><i class="fa-solid fa-star"></i> الأكثر مبيعاً</span>
+                        </div>
+                        <h4 class="text-xl font-bold text-brand-dark group-hover:text-brand-pink transition-colors font-header-btn">باقة 4 جلسات ليزر متكاملة مع الرتوش</h4>
+                        <p class="text-slate-500 text-sm">أجهزة ليزر جنتل برو وليد برو الإيطالية للتبريد الفعال والمطابقة لأحدث المعايير دون أي شعور بالألم وتحت إشراف طبي كامل.</p>
+                        <div class="flex items-baseline gap-3 pt-4 font-header-btn">
+                            <span class="text-3xl font-extrabold text-brand-dark">350 ر.س</span>
+                            <span class="text-sm text-slate-400 line-through">850 ر.س</span>
+                            <span class="text-xs bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded font-bold">خصم 58%</span>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-white/50 border-t border-pink-100/50 font-header-btn">
+                        <a href="#booking-section" class="block text-center bg-gradient-to-r from-brand-pink to-brand-purple hover:opacity-95 text-white font-bold py-3 rounded-xl transition-colors">احجز العرض واستلم الموعد</a>
+                    </div>
+                </div>
+
+                <!-- Offer Card 2 -->
+                <div class="bg-brand-light rounded-3xl overflow-hidden border border-pink-100/60 hover:shadow-xl transition-shadow flex flex-col justify-between group">
+                    <div class="p-6 space-y-4">
+                        <div class="flex justify-between items-center font-header-btn">
+                            <span class="bg-amber-100 text-amber-700 text-xs px-3 py-1 rounded-full font-bold">تبييض وتنظيف أسنان</span>
+                            <span class="text-brand-pink font-bold text-sm"><i class="fa-solid fa-sparkles"></i> عرض مميز</span>
+                        </div>
+                        <h4 class="text-xl font-bold text-brand-dark group-hover:text-brand-pink transition-colors font-header-btn">جلسة إزالة الجير + تبييض هوليود Zoom 4</h4>
+                        <p class="text-slate-500 text-sm">احصل على الابتسامة البراقة والبيضاء في جلسة واحدة فقط بواسطة تقنية التفتيح اللطيف لمينا الأسنان الفعالة جداً.</p>
+                        <div class="flex items-baseline gap-3 pt-4 font-header-btn">
+                            <span class="text-3xl font-extrabold text-brand-dark">499 ر.س</span>
+                            <span class="text-sm text-slate-400 line-through">1200 ر.س</span>
+                            <span class="text-xs bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded font-bold">خصم 58%</span>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-white/50 border-t border-pink-100/50 font-header-btn">
+                        <a href="#booking-section" class="block text-center bg-gradient-to-r from-brand-pink to-brand-purple hover:opacity-95 text-white font-bold py-3 rounded-xl transition-colors">احجز العرض واستلم الموعد</a>
+                    </div>
+                </div>
+
+                <!-- Offer Card 3 -->
+                <div class="bg-brand-light rounded-3xl overflow-hidden border border-pink-100/60 hover:shadow-xl transition-shadow flex flex-col justify-between group">
+                    <div class="p-6 space-y-4">
+                        <div class="flex justify-between items-center font-header-btn">
+                            <span class="bg-purple-100 text-purple-700 text-xs px-3 py-1 rounded-full font-bold">نضارة وعناية كاملة</span>
+                            <span class="text-rose-500 font-bold text-sm"><i class="fa-solid fa-fire"></i>  حصري</span>
+                        </div>
+                        <h4 class="text-xl font-bold text-brand-dark group-hover:text-brand-pink transition-colors font-header-btn">جلسة هيدرافيشيل + تقشير كربوني </h4>
+                        <p class="text-slate-500 text-sm">لإزالة الأوساخ وتنظيف مسام البشرة بعمق لتحفيز إنتاج الكولاجين وضمان نضارة وإشراقاً لوجهك بمثالية تامة.</p>
+                        <div class="flex items-baseline gap-3 pt-4 font-header-btn">
+                            <span class="text-3xl font-extrabold text-brand-dark">220 ر.س</span>
+                            <span class="text-sm text-slate-400 line-through">600 ر.س</span>
+                            <span class="text-xs bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded font-bold">خصم 63%</span>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-white/50 border-t border-pink-100/50 font-header-btn">
+                        <a href="#booking-section" class="block text-center bg-gradient-to-r from-brand-pink to-brand-purple hover:opacity-95 text-white font-bold py-3 rounded-xl transition-colors">احجز العرض واستلم الموعد</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Doctors Section (أطباؤنا) -->
+    <section id="doctors" class="py-20 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3 font-header-btn">
+                <span class="text-brand-purple font-extrabold text-xs uppercase tracking-wider bg-purple-100 px-3.5 py-1 rounded-full"><i class="fa-solid fa-award ml-1.5"></i>الخبرة والموثوقية</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark">نخبة وكفاءات مجمع سوار العناية</h2>
+                <p class="text-slate-500 text-sm">أطباؤنا حريصون على تقديم رعاية طبية متكاملة تتوافق مع تطلعاتكم</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Doctor Card 1 -->
+                <div class="bg-white rounded-3xl overflow-hidden border border-pink-100/50 shadow-sm hover:shadow-md transition-shadow text-right">
+                    <div class="h-64 bg-gradient-to-tr from-brand-pink/20 to-brand-purple/20 flex items-center justify-center relative">
+                        <!-- Graphic Placeholder for Doctor -->
+                        <svg class="w-1/3 h-1/3 text-brand-purple/30" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                        </svg>
+                        <div class="absolute bottom-4 right-4 bg-brand-pink text-white text-xs font-bold px-3 py-1 rounded-full font-header-btn">
+                            جلدية وتجميل وليزر
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-2 font-header-btn">
+                        <h4 class="text-xl font-bold text-brand-dark">د. ريما العسيري</h4>
+                        <p class="text-brand-purple text-xs font-semibold">نائبة طب وجراحة الجلدية والتجميل</p>
+                        <p class="text-slate-500 text-xs font-amiri leading-relaxed pt-2">أكثر من 10 سنوات خبرة في استخدام تقنيات الليزر المتقدم وحقن الفيلر والبوتوكس وخيوط شد البشرة.</p>
+                        <div class="flex items-center justify-between pt-4 border-t border-slate-100 text-xs">
+                            <span class="text-slate-400">متاحة بفرع تبوك</span>
+                            <a href="#booking-section" class="text-brand-pink font-bold hover:underline">احجز موعداً <i class="fa-solid fa-chevron-left text-[10px]"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 2 -->
+                <div class="bg-white rounded-3xl overflow-hidden border border-pink-100/50 shadow-sm hover:shadow-md transition-shadow text-right">
+                    <div class="h-64 bg-gradient-to-tr from-brand-purple/20 to-brand-pink/20 flex items-center justify-center relative">
+                        <!-- Graphic Placeholder for Doctor -->
+                        <svg class="w-1/3 h-1/3 text-brand-pink/30" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                        </svg>
+                        <div class="absolute bottom-4 right-4 bg-brand-purple text-white text-xs font-bold px-3 py-1 rounded-full font-header-btn">
+                            طب وجراحة الأسنان
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-2 font-header-btn">
+                        <h4 class="text-xl font-bold text-brand-dark">د. فهد البلوي</h4>
+                        <p class="text-brand-pink text-xs font-semibold">استشاري تركيبات وزراعة الأسنان</p>
+                        <p class="text-slate-500 text-xs font-amiri leading-relaxed pt-2">حاصل على البورد السعودي في زراعة وتركيبات الأسنان وتجميل الابتسامة (هوليوود سمايل الرقمية).</p>
+                        <div class="flex items-center justify-between pt-4 border-t border-slate-100 text-xs">
+                            <span class="text-slate-400">متاح بفرع تبوك</span>
+                            <a href="#booking-section" class="text-brand-purple font-bold hover:underline">احجز موعداً <i class="fa-solid fa-chevron-left text-[10px]"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Doctor Card 3 -->
+                <div class="bg-white rounded-3xl overflow-hidden border border-pink-100/50 shadow-sm hover:shadow-md transition-shadow text-right">
+                    <div class="h-64 bg-gradient-to-tr from-brand-pink/20 to-brand-purple/20 flex items-center justify-center relative">
+                        <!-- Graphic Placeholder for Doctor -->
+                        <svg class="w-1/3 h-1/3 text-brand-purple/30" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                        </svg>
+                        <div class="absolute bottom-4 right-4 bg-brand-pink text-white text-xs font-bold px-3 py-1 rounded-full font-header-btn">
+                            أخصائية عيادة الأطفال
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-2 font-header-btn">
+                        <h4 class="text-xl font-bold text-brand-dark">د. سارة الشهري</h4>
+                        <p class="text-brand-purple text-xs font-semibold">أخصائية طب وجراحة الأطفال</p>
+                        <p class="text-slate-500 text-xs font-amiri leading-relaxed pt-2">متخصصة في متابعة حديثي الولادة ونمو الأطفال والتحصينات الوقائية بطرق علمية ولطيفة تناسب طفلك.</p>
+                        <div class="flex items-center justify-between pt-4 border-t border-slate-100 text-xs">
+                            <span class="text-slate-400">متاحة بفرع تبوك</span>
+                            <a href="#booking-section" class="text-brand-pink font-bold hover:underline">احجز موعداً <i class="fa-solid fa-chevron-left text-[10px]"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials / Patient Feedbacks -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl font-extrabold text-brand-dark font-header-btn">ماذا يقول مراجعونا في تبوك؟</h2>
+                <p class="text-slate-500 mt-2 font-header-btn text-sm">ثقة مرضانا وعائلاتهم هي غايتنا ومحرك تميزنا الطبي المستمر</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-brand-light p-8 rounded-3xl border border-pink-100/50 shadow-sm text-right space-y-4">
+                    <div class="flex items-center gap-1 text-gold-500">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-600 text-sm italic">"قمت بعمل جلسات ليزر لإزالة الشعر لديهم بفرع تبوك، الطاقم الطبي قمة في الأخلاق والتعامل والأجهزة متطورة وجديدة مريحة جداً بالتجربة."</p>
+                    <div class="font-header-btn">
+                        <h5 class="font-bold text-brand-dark text-sm">سارة العتيبي</h5>
+                        <span class="text-slate-400 text-xs">مراجعة عيادة الجلدية</span>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-brand-light p-8 rounded-3xl border border-pink-100/50 shadow-sm text-right space-y-4">
+                    <div class="flex items-center gap-1 text-gold-500">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-600 text-sm italic">"مجمع متكامل ونظيف جداً. تجربة زراعة وتجميل أسناني كانت ممتازة وسريعة بفضل الدكتور فهد البلوي، أفضل دكتور أسنان تعاملت معه في تبوك."</p>
+                    <div class="font-header-btn">
+                        <h5 class="font-bold text-brand-dark text-sm">أبو فهد السبيعي</h5>
+                        <span class="text-slate-400 text-xs">مراجع عيادة الأسنان</span>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-brand-light p-8 rounded-3xl border border-pink-100/50 shadow-sm text-right space-y-4">
+                    <div class="flex items-center gap-1 text-gold-500">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-600 text-sm italic">"من أفضل العيادات والمجمعات الطبية في تبوك، السعر ممتاز مقارنة بالخدمة الراقية، والأهم من ذلك التزامهم بمواعيد الحجوزات والتعامل المحترم."</p>
+                    <div class="font-header-btn">
+                        <h5 class="font-bold text-brand-dark text-sm">د. خالد الرويلي</h5>
+                        <span class="text-slate-400 text-xs">مراجع عيادة الأطفال والطب العام</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-slate-300 py-16 text-right font-header-btn">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-12 border-b border-white/10 pb-12">
+            
+            <!-- Col 1: Brand Info -->
+            <div class="space-y-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 flex items-center justify-center bg-white rounded-lg">
+                        <svg viewBox="0 0 100 110" class="w-8 h-8" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M 50,60 C 35,60 28,65 28,80 C 28,95 35,105 40,105 C 44,105 46,101 50,101 C 54,101 56,105 60,105 C 65,105 72,95 72,80 C 72,65 65,60 50,60 Z" fill="none" stroke="#D96C9D" stroke-width="6" />
+                            <path d="M 50,56 C 45,45 20,40 28,25 C 33,15 48,22 50,42" fill="#D96C9D" />
+                            <path d="M 50,56 C 55,45 80,40 72,25 C 67,15 52,22 50,42" fill="#8B5FBF" />
+                        </svg>
+                    </div>
+                    <span class="text-xl font-extrabold text-white">سوار العناية</span>
+                </div>
+                <p class="text-sm text-slate-400 font-amiri leading-relaxed">
+                    نهتم بصحتك وجمالك لنوفر لعائلتك أرقى خدمات الرعاية والتشخيص بأحدث المعايير الطبية المعتمدة بتبوك.
+                </p>
+                <!-- Social media icons in footer -->
+                <div class="flex gap-4 pt-2 text-xl text-brand-pink">
+                    <a href="https://instagram.com" target="_blank" class="hover:text-white transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://snapchat.com" target="_blank" class="hover:text-white transition-colors"><i class="fa-brands fa-snapchat"></i></a>
+                    <a href="https://tiktok.com" target="_blank" class="hover:text-white transition-colors"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://twitter.com" target="_blank" class="hover:text-white transition-colors"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://wa.me/966500000000" target="_blank" class="hover:text-white transition-colors"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <!-- Col 2: Internal Navigation -->
+            <div>
+                <h5 class="text-white font-bold text-base mb-4">أقسامنا الطبية</h5>
+                <ul class="space-y-2.5 text-sm text-slate-400">
+                    <li><a href="#services" class="hover:text-brand-pink transition-colors">عيادة طب وتجميل الأسنان</a></li>
+                    <li><a href="#services" class="hover:text-brand-pink transition-colors">عيادة الجلدية والليزر والتجميل</a></li>
+                    <li><a href="#services" class="hover:text-brand-pink transition-colors">عيادة الأطفال والطب العام</a></li>
+                    <li><a href="#services" class="hover:text-brand-pink transition-colors">مختبر الفحوصات الفورية</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Working Hours -->
+            <div>
+                <h5 class="text-white font-bold text-base mb-4">أوقات العمل الرسمية</h5>
+                <ul class="space-y-2 text-sm text-slate-400">
+                    <li>السبت - الخميس: من 8:00 ص حتى 10:00 م</li>
+                    <li>قسم الطوارئ: متاح 24 ساعة طوال أيام الأسبوع</li>
+                    <li>الجمعة: العيادات التخصصية مغلقة / قسم الطوارئ متاح</li>
+                </ul>
+            </div>
+
+            <!-- Col 4: Reach out info -->
+            <div class="space-y-3">
+                <h5 class="text-white font-bold text-base mb-4">موقعنا في تبوك</h5>
+                <p class="text-sm text-slate-400 leading-relaxed"><i class="fa-solid fa-location-dot text-brand-pink ml-2"></i> المملكة العربية السعودية، تبوك، طريق الأمير فهد بن سلطان</p>
+                <p class="text-sm text-slate-400"><i class="fa-solid fa-envelope text-brand-pink ml-2"></i> contact@swar-al-inaya.com</p>
+                <p class="text-sm text-slate-400"><i class="fa-solid fa-phone text-brand-pink ml-2"></i> 920002143</p>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+            <p>© 2026 مجمع سوار العناية الطبي بتبوك. جميع الحقوق محفوظة.</p>
+            <p>تم تطوير وتصميم النموذج الأولي وعرض الهوية الرقمية لغرض الإقناع والتطوير المبدئي.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive JS scripts -->
+    <script>
+        // Custom mobile navigation logic
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenuCloseBtn = document.getElementById('mobile-menu-close-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.remove('translate-x-full');
+        });
+
+        const closeMobileMenu = () => {
+            mobileMenu.classList.add('translate-x-full');
+        };
+
+        mobileMenuCloseBtn.addEventListener('click', closeMobileMenu);
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', closeMobileMenu);
+        });
+
+        // Booking submission simulation
+        function handleDemoBooking(event) {
+            event.preventDefault();
+            
+            const specVal = document.getElementById('spec-select').value;
+            const docVal = document.getElementById('doc-select').value;
+            const dateVal = document.getElementById('date-select').value;
+
+            document.getElementById('modal-spec').innerText = specVal;
+            document.getElementById('modal-doc').innerText = docVal;
+            document.getElementById('modal-date').innerText = dateVal;
+
+            const modal = document.getElementById('success-modal');
+            modal.classList.remove('hidden');
+        }
+
+        function closeSuccessModal() {
+            const modal = document.getElementById('success-modal');
+            modal.classList.add('hidden');
+            document.getElementById('booking-form').reset();
+        }
+    </script>
+</body>
+</html>
